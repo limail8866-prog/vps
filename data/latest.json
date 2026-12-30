@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T13:40:20.129536+08:00",
+  "generated_at": "2026-12-30T12:40:41.481524+08:00",
   "timezone": "Asia/Shanghai",
   "fx": {
     "base": "USD",
     "rates": {
-      "CNY": "6.691605",
+      "CNY": "6.682196",
       "USD": "1"
     },
-    "fetched_at": "2026-12-29T05:40:20.128854+00:00",
+    "fetched_at": "2026-12-30T04:40:41.480812+00:00",
     "cached": false,
     "warning": null
   },
@@ -24,11 +24,11 @@
       "billing_cycle": "annually",
       "renewal_same": true,
       "url": "https://my.racknerd.com/cart.php?a=add&pid=952",
-      "fetched_at": "2026-12-29T05:40:13.075752+00:00",
+      "fetched_at": "2026-12-30T04:40:34.466327+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "12.2623661625",
-      "cny_per_gb": "12.2623661625"
+      "monthly_cny": "12.24512417",
+      "cny_per_gb": "12.24512417"
     },
     {
       "provider": "CloudCone",
@@ -42,11 +42,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/516/create?token=ssd-vps-1",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "15.613745",
-      "cny_per_gb": "15.613745"
+      "monthly_cny": "15.59179066666666666666666667",
+      "cny_per_gb": "15.59179066666666666666666667"
     },
     {
       "provider": "DediRock",
@@ -60,11 +60,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/the-i9-dream/i9-vps-ny-core",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "19.5116049125",
-      "cny_per_gb": "9.75580245625"
+      "monthly_cny": "19.48416983666666666666666667",
+      "cny_per_gb": "9.742084918333333333333333335"
     },
     {
       "provider": "RackNerd",
@@ -78,11 +78,11 @@
       "billing_cycle": "annually",
       "renewal_same": true,
       "url": "https://my.racknerd.com/cart.php?a=add&pid=953",
-      "fetched_at": "2026-12-29T05:40:13.075752+00:00",
+      "fetched_at": "2026-12-30T04:40:34.466327+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "20.0692386625",
-      "cny_per_gb": "10.03461933125"
+      "monthly_cny": "20.04101950333333333333333333",
+      "cny_per_gb": "10.02050975166666666666666666"
     },
     {
       "provider": "DediRock",
@@ -96,11 +96,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/the-i9-dream/i9-vps-ny-plus",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "25.0879424125",
-      "cny_per_gb": "8.362647470833333333333333333"
+      "monthly_cny": "25.05266650333333333333333333",
+      "cny_per_gb": "8.350888834444444444444444443"
     },
     {
       "provider": "CloudCone",
@@ -114,11 +114,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/517/create?token=ssd-vps-2",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "25.6511525",
-      "cny_per_gb": "12.82557625"
+      "monthly_cny": "25.61508466666666666666666667",
+      "cny_per_gb": "12.80754233333333333333333334"
     },
     {
       "provider": "DediRock",
@@ -132,11 +132,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/vps-storage/storage-starter",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "26.69950395",
-      "cny_per_gb": "53.3990079"
+      "monthly_cny": "26.66196204",
+      "cny_per_gb": "53.32392408"
     },
     {
       "provider": "DediRock",
@@ -150,11 +150,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/the-i9-dream/i9-vps-ny-power",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "30.6642799125",
-      "cny_per_gb": "7.666069978125"
+      "monthly_cny": "30.62116317",
+      "cny_per_gb": "7.6552907925"
     },
     {
       "provider": "RackNerd",
@@ -168,11 +168,11 @@
       "billing_cycle": "annually",
       "renewal_same": true,
       "url": "https://my.racknerd.com/cart.php?a=add&pid=954",
-      "fetched_at": "2026-12-29T05:40:13.075752+00:00",
+      "fetched_at": "2026-12-30T04:40:34.466327+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "33.4524486625",
-      "cny_per_gb": "8.363112165625"
+      "monthly_cny": "33.40541150333333333333333333",
+      "cny_per_gb": "8.351352875833333333333333332"
     },
     {
       "provider": "CloudCone",
@@ -186,11 +186,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/518/create?token=ssd-vps-3",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "38.47672875",
-      "cny_per_gb": "12.82557625"
+      "monthly_cny": "38.422627",
+      "cny_per_gb": "12.80754233333333333333333333"
     },
     {
       "provider": "DediRock",
@@ -204,11 +204,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/kvm-vps-hosting/kvm-vps-start",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "40.08271395",
-      "cny_per_gb": "40.08271395"
+      "monthly_cny": "40.02635404",
+      "cny_per_gb": "40.02635404"
     },
     {
       "provider": "DediRock",
@@ -222,11 +222,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/buffalo-kvm-vps/buff-kvm-vps-start",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "40.08271395",
-      "cny_per_gb": "40.08271395"
+      "monthly_cny": "40.02635404",
+      "cny_per_gb": "40.02635404"
     },
     {
       "provider": "DediRock",
@@ -240,11 +240,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/vps-storage/storage-essentials",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "40.08271395",
-      "cny_per_gb": "40.08271395"
+      "monthly_cny": "40.02635404",
+      "cny_per_gb": "40.02635404"
     },
     {
       "provider": "RackNerd",
@@ -258,11 +258,11 @@
       "billing_cycle": "annually",
       "renewal_same": true,
       "url": "https://my.racknerd.com/cart.php?a=add&pid=955",
-      "fetched_at": "2026-12-29T05:40:13.075752+00:00",
+      "fetched_at": "2026-12-30T04:40:34.466327+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "50.1814611625",
-      "cny_per_gb": "8.363576860416666666666666667"
+      "monthly_cny": "50.11090150333333333333333333",
+      "cny_per_gb": "8.351816917222222222222222222"
     },
     {
       "provider": "CloudCone",
@@ -276,11 +276,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/519/create?token=ssd-vps-4",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "51.302305",
-      "cny_per_gb": "12.82557625"
+      "monthly_cny": "51.23016933333333333333333333",
+      "cny_per_gb": "12.80754233333333333333333333"
     },
     {
       "provider": "DediRock",
@@ -294,11 +294,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/kvm-vps-hosting/kvm-vps-pro",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "60.15752895",
-      "cny_per_gb": "30.078764475"
+      "monthly_cny": "60.07294204",
+      "cny_per_gb": "30.03647102"
     },
     {
       "provider": "DediRock",
@@ -312,11 +312,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/buffalo-kvm-vps/buff-kvm-vps-essentials",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "60.15752895",
-      "cny_per_gb": "30.078764475"
+      "monthly_cny": "60.07294204",
+      "cny_per_gb": "30.03647102"
     },
     {
       "provider": "DediRock",
@@ -330,11 +330,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/vps-storage/storage-plus",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "66.84913395",
-      "cny_per_gb": "33.424566975"
+      "monthly_cny": "66.75513804",
+      "cny_per_gb": "33.37756902"
     },
     {
       "provider": "RackNerd",
@@ -348,11 +348,11 @@
       "billing_cycle": "annually",
       "renewal_same": true,
       "url": "https://my.racknerd.com/cart.php?a=add&pid=956",
-      "fetched_at": "2026-12-29T05:40:13.075752+00:00",
+      "fetched_at": "2026-12-30T04:40:34.466327+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "66.9104736625",
-      "cny_per_gb": "8.3638092078125"
+      "monthly_cny": "66.81639150333333333333333333",
+      "cny_per_gb": "8.352048937916666666666666666"
     },
     {
       "provider": "DediRock",
@@ -366,11 +366,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/kvm-vps-hosting/kvm-vps-plus",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "86.92394895",
-      "cny_per_gb": "21.7309872375"
+      "monthly_cny": "86.80172604",
+      "cny_per_gb": "21.70043151"
     },
     {
       "provider": "DediRock",
@@ -384,11 +384,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://billing.dedirock.com/index.php/store/buffalo-kvm-vps/buff-kvm-vps-plus",
-      "fetched_at": "2026-12-29T05:40:17.225489+00:00",
+      "fetched_at": "2026-12-30T04:40:38.671292+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "86.92394895",
-      "cny_per_gb": "21.7309872375"
+      "monthly_cny": "86.80172604",
+      "cny_per_gb": "21.70043151"
     },
     {
       "provider": "CloudCone",
@@ -402,11 +402,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/520/create?token=ssd-vps-5",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "97.0282725",
-      "cny_per_gb": "12.1285340625"
+      "monthly_cny": "96.891842",
+      "cny_per_gb": "12.11148025"
     },
     {
       "provider": "CloudCone",
@@ -420,11 +420,11 @@
       "billing_cycle": "annually",
       "renewal_same": null,
       "url": "https://app.cloudcone.com/vps/521/create?token=ssd-vps-6",
-      "fetched_at": "2026-12-29T05:40:14.217521+00:00",
+      "fetched_at": "2026-12-30T04:40:35.418882+00:00",
       "renewal_note": "同周期自动续费；可提前45天通知调整费用（无锁价保证）",
       "renewal_url": "https://cloudcone.com/policies/terms/",
-      "monthly_cny": "179.5580675",
-      "cny_per_gb": "11.22237921875"
+      "monthly_cny": "179.3055926666666666666666667",
+      "cny_per_gb": "11.20659954166666666666666667"
     },
     {
       "provider": "BuyVM",
@@ -438,11 +438,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1506",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "401.49630000",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "400.93176000",
+      "cny_per_gb": "25.0582350"
     },
     {
       "provider": "BuyVM",
@@ -456,11 +456,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1418",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "401.49630000",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "400.93176000",
+      "cny_per_gb": "25.0582350"
     },
     {
       "provider": "BuyVM",
@@ -474,11 +474,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1419",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "501.87037500",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "501.16470000",
+      "cny_per_gb": "25.0582350"
     },
     {
       "provider": "BuyVM",
@@ -492,11 +492,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1508",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "602.24445000",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "601.39764000",
+      "cny_per_gb": "25.0582350"
     },
     {
       "provider": "BuyVM",
@@ -510,11 +510,11 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1420",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "602.24445000",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "601.39764000",
+      "cny_per_gb": "25.0582350"
     },
     {
       "provider": "BuyVM",
@@ -528,17 +528,17 @@
       "billing_cycle": "monthly",
       "renewal_same": null,
       "url": "https://my.frantech.ca/cart.php?a=add&pid=1421",
-      "fetched_at": "2026-12-29T05:40:19.712782+00:00",
+      "fetched_at": "2026-12-30T04:40:41.077780+00:00",
       "renewal_note": null,
       "renewal_url": null,
-      "monthly_cny": "702.61852500",
-      "cny_per_gb": "25.09351875"
+      "monthly_cny": "701.63058000",
+      "cny_per_gb": "25.0582350"
     }
   ],
   "unranked_plans": [],
   "failures": {},
   "changes": {
-    "baseline_date": "2026-12-28",
+    "baseline_date": "2026-12-29",
     "events": [],
     "warnings": [],
     "skipped_providers": []
